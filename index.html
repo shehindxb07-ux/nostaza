@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#1d3a2c" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests" />
+<meta http-equiv="X-Content-Type-Options" content="nosniff" />
+<title>Nostaza — Kerala Cuisine, Al Warqa, Dubai</title>
+<meta name="description" content="Nostaza Restaurant. Malabari Kerala cuisine in Al Warqa 1, Dubai. Slow-cooked curries, hand-folded biryani, sea-fresh fish in banana leaf. 4.5★ on Google." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+<!-- ============== NAV ============== -->
+<nav class="nav" aria-label="Primary">
+  <a href="#top" class="nav__mark" aria-label="Nostaza Restaurant, home">
+    <svg viewBox="0 0 40 40" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 5 L8 12 M10.5 5 L10.5 12 M13 5 L13 12"/>
+      <path d="M7 12 L14 12" stroke-width="1"/>
+      <path d="M10.5 12 L10.5 22"/>
+      <path d="M19.5 3 L22.5 3 L22.5 17 L19.5 17 Z" fill="currentColor" stroke="none"/>
+      <path d="M21 17 L21 27"/>
+      <ellipse cx="30" cy="8" rx="2.5" ry="4.5"/>
+      <path d="M30 12.5 L30 22"/>
+      <path d="M10.5 22 L24 33 M30 22 L16 33" opacity="0.85"/>
+    </svg>
+    <span class="wordmark wordmark--sm">Nostaza</span>
+  </a>
+  <ul class="nav__links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#fullmenu">Full Menu</a></li>
+    <li><a href="#story">Story</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a href="tel:+971586879655" class="nav__cta">Reserve</a>
+</nav>
+
+<!-- ============== HERO (scroll-reveal video) ============== -->
+<header id="top" class="reveal-hero" role="banner" aria-label="Nostaza">
+  <div class="reveal-hero__sticky">
+    <video class="reveal-hero__video"
+           autoplay muted loop playsinline preload="metadata"
+           poster="assets/gallery-01.jpg">
+      <source src="assets/hero.webm" type="video/webm" />
+      <source src="assets/hero.mp4" type="video/mp4" />
+    </video>
+    <div class="reveal-hero__veil" aria-hidden="true"></div>
+
+    <div class="reveal-hero__content">
+      <div class="reveal-hero__top">
+        <span class="reveal-hero__rule" aria-hidden="true"></span>
+        <p class="reveal-hero__eyebrow">Est. Al Warqa &nbsp;·&nbsp; Dubai</p>
+      </div>
+
+      <h1 class="reveal-hero__title">
+        <span class="rh-line">Nostaza</span>
+        <span class="rh-line rh-line--alt">Restaurant</span>
+      </h1>
+
+      <p class="reveal-hero__sub">Malabar kitchen. Al Warqa 1, Dubai.</p>
+
+      <div class="reveal-hero__cta">
+        <a href="tel:+971586879655" class="rh-cta rh-cta--box">
+          <span>Reserve a Table</span>
+          <span class="rh-cta__arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#menu" class="rh-cta rh-cta--link">View the Menu</a>
+      </div>
+    </div>
+
+    <div class="reveal-hero__bl" aria-hidden="true">
+      <span class="reveal-hero__rule reveal-hero__rule--sm"></span>
+      <span>A Malabar Kitchen</span>
+    </div>
+
+    <a href="#intro" class="reveal-hero__br" aria-label="Scroll down">
+      <span>Scroll</span>
+      <span class="reveal-hero__br-arrow" aria-hidden="true">↓</span>
+    </a>
+  </div>
+</header>
+
+<!-- ============== INTRO (rating + CTAs + info strip) ============== -->
+<section id="intro" class="intro" aria-label="At a glance">
+  <div class="intro__inner">
+    <div class="intro__rating reveal">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <strong data-count="4.5" aria-label="4.5">4.5</strong>
+      <span class="intro__rating-sub">319 Google reviews</span>
+    </div>
+
+    <div class="intro__cta reveal" style="--i:1">
+      <a href="#menu" class="pill pill--solid">View the Menu</a>
+      <a href="tel:+971586879655" class="pill pill--ghost">
+        <span>Call to Reserve</span>
+        <span class="pill__meta">058 687 9655</span>
+      </a>
+    </div>
+
+    <ul class="intro__strip reveal" style="--i:2">
+      <li><span>Hours</span><strong>6 AM – 2 AM, Daily</strong></li>
+      <li><span>Cuisine</span><strong>Malabar Kerala</strong></li>
+      <li><span>Delivery</span><strong>Talabat · Al Warqa</strong></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============== WORDMARK BAND ============== -->
+<section class="brand" aria-label="Nostaza brand">
+  <svg class="brand__icon" viewBox="0 0 40 40" width="92" height="92" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M8 5 L8 12 M10.5 5 L10.5 12 M13 5 L13 12"/>
+    <path d="M7 12 L14 12" stroke-width="0.9"/>
+    <path d="M10.5 12 L10.5 22"/>
+    <path d="M19.5 3 L22.5 3 L22.5 17 L19.5 17 Z" fill="currentColor" stroke="none"/>
+    <path d="M21 17 L21 27"/>
+    <ellipse cx="30" cy="8" rx="2.5" ry="4.5"/>
+    <path d="M30 12.5 L30 22"/>
+    <path d="M10.5 22 L24 33 M30 22 L16 33" opacity="0.85"/>
+  </svg>
+  <h2 class="brand__mark wordmark" aria-label="Nostaza">
+    <span class="letter">N</span><span class="letter">o</span><span class="letter">s</span><span class="letter">t</span><span class="letter">a</span><span class="letter">z</span><span class="letter">a</span>
+  </h2>
+  <p class="brand__sub">Restaurant</p>
+  <p class="brand__tag">A Fusion of Flavours &nbsp;·&nbsp; Tradition &nbsp;·&nbsp; Taste</p>
+</section>
+
+<!-- ============== STORY ============== -->
+<section id="story" class="story" aria-labelledby="story-heading">
+  <div class="story__lamp" aria-hidden="true"></div>
+  <p class="kicker reveal">— The House</p>
+  <h2 id="story-heading" class="story__heading reveal">
+    A kitchen built on <em>coast, coconut,</em> and patience.
+  </h2>
+  <div class="story__body">
+    <p class="reveal">
+      <span class="drop">N</span>ostaza opened on a quiet stretch of Al Warqa 1 with a small ambition — to cook the food of Malabar the way it is cooked at home. Spice ground in the morning. Coconut broken, not bought. Biryani dum-sealed in clay and opened at the table.
+    </p>
+    <p class="reveal">
+      Behind the pots are hands that learned to cook on the Malabar coast, where every meal begins with curry leaves picked at sunrise and a fish chosen at the harbour. Four thousand kilometres and twenty years later, the same hands serve you here in Al Warqa — ginger root and tamarind always within reach, nothing in haste.
+    </p>
+    <p class="reveal">
+      Three hundred and nineteen guests have left their mark with four and a half stars. We keep cooking the way they remembered it.
+    </p>
+  </div>
+</section>
+
+<!-- ============== FEATURED MENU (bento) ============== -->
+<section id="menu" class="menu" aria-labelledby="menu-heading">
+  <div class="menu__head">
+    <p class="kicker reveal">01 — From the Kitchen</p>
+    <h2 id="menu-heading" class="heading reveal">A Curated <em>Half-Dozen.</em></h2>
+    <p class="lede reveal">Six dishes from a longer menu — what we serve when we want to be remembered.</p>
+  </div>
+
+  <div class="bento">
+    <article class="bento__card bento__card--feature bento__card--dark reveal" style="--i:0">
+      <div class="bento__num">i</div>
+      <span class="bento__tag bento__tag--emerald">Signature</span>
+      <h3 class="bento__name">Beef Naadan Curry</h3>
+      <p class="bento__desc">Slow-cooked Malabar beef, roasted coconut, fresh curry leaf, black pepper from the hills. Pot-finished, table-served.</p>
+    </article>
+
+    <article class="bento__card reveal" style="--i:1">
+      <div class="bento__num">ii</div>
+      <h3 class="bento__name">Malabar Chicken Biryani</h3>
+      <p class="bento__desc">Khyma rice, dum-sealed with saffron and fried onions.</p>
+    </article>
+
+    <article class="bento__card reveal" style="--i:2">
+      <div class="bento__num">iii</div>
+      <span class="bento__tag bento__tag--spice">Coast</span>
+      <h3 class="bento__name">Karimeen Pollichathu</h3>
+      <p class="bento__desc">Pearl spot fish, banana-leaf grilled with shallot-tamarind masala.</p>
+    </article>
+
+    <article class="bento__card bento__card--wide reveal" style="--i:3">
+      <div class="bento__num">iv</div>
+      <h3 class="bento__name">Appam &amp; Coconut Stew</h3>
+      <p class="bento__desc">Lacy fermented rice pancakes, soft-centred, ladled with a quiet chicken stew in coconut milk. Eaten with the hands, by tradition.</p>
+    </article>
+
+    <article class="bento__card reveal" style="--i:4">
+      <div class="bento__num">v</div>
+      <h3 class="bento__name">Masala Dosa</h3>
+      <p class="bento__desc">Crisp lentil-and-rice crepe, paper thin, folded over spiced potato.</p>
+    </article>
+
+    <article class="bento__card bento__card--dark reveal" style="--i:5">
+      <div class="bento__num">vi</div>
+      <span class="bento__tag bento__tag--spice">House</span>
+      <h3 class="bento__name">Passion Fruit Mojito</h3>
+      <p class="bento__desc">Mint torn by hand, lime, raw passion fruit, soda — built tall.</p>
+    </article>
+  </div>
+
+  <p class="menu__foot reveal">
+    Order the full menu on
+    <a class="link" href="https://www.talabat.com/uae/nostaza-restaurant" target="_blank" rel="noopener">Talabat</a>
+    &nbsp;·&nbsp;
+    <a class="link" href="https://www.zomato.com/dubai/nostaza-restaurant-al-warqa" target="_blank" rel="noopener">Zomato</a>
+  </p>
+</section>
+
+<!-- ============== GALLERY GRID ============== -->
+<section id="gallery" class="gallery" aria-labelledby="gallery-heading">
+  <div class="gallery__head">
+    <p class="kicker reveal">02 — The House</p>
+    <h2 id="gallery-heading" class="heading reveal">From <em>storefront to plate.</em></h2>
+  </div>
+
+  <div class="grid">
+    <figure class="grid__cell grid__cell--lead reveal">
+      <img src="assets/gallery-01.jpg" alt="Beef Naadan Curry served on a banana leaf with curry leaves, dried chillies and a clay pot of gravy" loading="lazy" />
+      <figcaption data-plate="Plate i ·">Beef Naadan Curry &nbsp;·&nbsp; on banana leaf</figcaption>
+    </figure>
+    <figure class="grid__cell reveal" style="--i:1">
+      <img src="assets/gallery-02.jpg" alt="Malabar Chicken Biryani in a dark clay pot, steam rising from the saffron rice" loading="lazy" />
+      <figcaption data-plate="Plate ii ·">Malabar Biryani &nbsp;·&nbsp; clay pot, dum-sealed</figcaption>
+    </figure>
+    <figure class="grid__cell reveal" style="--i:2">
+      <img src="assets/gallery-03.jpg" alt="Karimeen Pollichathu — pearl spot fish grilled in a banana leaf with shallot-tamarind masala" loading="lazy" />
+      <figcaption data-plate="Plate iii ·">Karimeen Pollichathu &nbsp;·&nbsp; banana-leaf grilled</figcaption>
+    </figure>
+    <figure class="grid__cell reveal" style="--i:3">
+      <img src="assets/gallery-04.jpg" alt="Three tall glasses of fresh mojitos — passion fruit, mint, and strawberry — on a brass bar mat" loading="lazy" />
+      <figcaption data-plate="Plate iv ·">Mojitos &nbsp;·&nbsp; from the bar</figcaption>
+    </figure>
+    <figure class="grid__cell reveal" style="--i:4">
+      <img src="assets/gallery-05.jpg" alt="Traditional Kerala sadya — rice surrounded by parippu, pachadi, avial, sambhar, olan, thoran, pappadam and payasam, served on a banana leaf" loading="lazy" />
+      <figcaption data-plate="Plate v ·">Sadya &nbsp;·&nbsp; Kerala-style</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============== FULL MENU READER ============== -->
+<section id="fullmenu" class="fullmenu" aria-labelledby="fullmenu-heading">
+  <div class="fullmenu__inner">
+    <div class="fullmenu__head">
+      <p class="kicker reveal">03 — The Printed Menu</p>
+      <h2 id="fullmenu-heading" class="heading reveal">Eight pages. <em>Every dish on offer.</em></h2>
+      <p class="lede reveal">Breakfast, signatures, Indian, seafood, Chinese, fresh juice — straight from the printed menu.</p>
+    </div>
+
+    <div class="reader reveal" role="region" aria-label="Menu page viewer">
+      <div class="reader__viewport">
+        <button class="reader__nav reader__nav--prev" type="button" aria-label="Previous menu page">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 4 L7 12 L15 20"/></svg>
+        </button>
+        <div class="reader__stage">
+          <figure class="reader__page is-active" data-label="Cover" aria-hidden="false"><img src="assets/menu-01.png" alt="Nostaza Restaurant menu cover" /></figure>
+          <figure class="reader__page" data-label="Breakfast & Starter" aria-hidden="true"><img src="assets/menu-02.png" alt="Breakfast and starter menu page" loading="lazy" /></figure>
+          <figure class="reader__page" data-label="Soup, Salad & Lunch" aria-hidden="true"><img src="assets/menu-03.png" alt="Soup, salad and lunch menu page" loading="lazy" /></figure>
+          <figure class="reader__page" data-label="Our Signature" aria-hidden="true"><img src="assets/menu-04.png" alt="Our Signature dishes menu page" loading="lazy" /></figure>
+          <figure class="reader__page" data-label="Indian Cuisine" aria-hidden="true"><img src="assets/menu-05.png" alt="Indian Cuisine menu page" loading="lazy" /></figure>
+          <figure class="reader__page" data-label="Seafood & Grill" aria-hidden="true"><img src="assets/menu-06.png" alt="Seafood and Grill menu page" loading="lazy" /></figure>
+          <figure class="reader__page" data-label="Chinese & Noodles" aria-hidden="true"><img src="assets/menu-07.png" alt="Chinese cuisine and noodles menu page" loading="lazy" /></figure>
+          <figure class="reader__page" data-label="Juice & Snacks" aria-hidden="true"><img src="assets/menu-08.png" alt="Fresh juice, mojitos, tea and snacks menu page" loading="lazy" /></figure>
+        </div>
+        <button class="reader__nav reader__nav--next" type="button" aria-label="Next menu page">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4 L17 12 L9 20"/></svg>
+        </button>
+      </div>
+
+      <div class="reader__meta">
+        <span class="reader__counter"><span class="reader__cur">01</span> <span class="reader__sep">/</span> <span class="reader__total">8</span></span>
+        <span class="reader__label">Cover</span>
+        <button class="reader__zoom" type="button" aria-label="View current page full size">
+          View full size
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 4 L20 4 L20 10 M20 4 L13 11 M10 20 L4 20 L4 14 M4 20 L11 13"/></svg>
+        </button>
+      </div>
+
+      <div class="reader__strip" role="tablist" aria-label="Jump to menu page">
+        <button class="reader__thumb is-active" type="button" role="tab" data-idx="0" aria-label="Page 1, Cover" aria-selected="true"><img src="assets/menu-01.png" alt="" loading="lazy" /><span>1</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="1" aria-label="Page 2, Breakfast and Starter" aria-selected="false"><img src="assets/menu-02.png" alt="" loading="lazy" /><span>2</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="2" aria-label="Page 3, Soup, Salad and Lunch" aria-selected="false"><img src="assets/menu-03.png" alt="" loading="lazy" /><span>3</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="3" aria-label="Page 4, Our Signature" aria-selected="false"><img src="assets/menu-04.png" alt="" loading="lazy" /><span>4</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="4" aria-label="Page 5, Indian Cuisine" aria-selected="false"><img src="assets/menu-05.png" alt="" loading="lazy" /><span>5</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="5" aria-label="Page 6, Seafood and Grill" aria-selected="false"><img src="assets/menu-06.png" alt="" loading="lazy" /><span>6</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="6" aria-label="Page 7, Chinese and Noodles" aria-selected="false"><img src="assets/menu-07.png" alt="" loading="lazy" /><span>7</span></button>
+        <button class="reader__thumb" type="button" role="tab" data-idx="7" aria-label="Page 8, Juice and Snacks" aria-selected="false"><img src="assets/menu-08.png" alt="" loading="lazy" /><span>8</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== REVIEW PULL QUOTE ============== -->
+<section id="reviews" class="reviews" aria-labelledby="reviews-heading">
+  <div class="reviews__inner">
+    <p class="kicker reveal">04 — On Google</p>
+    <h2 id="reviews-heading" class="reviews__quote reveal">
+      <span class="reviews__open" aria-hidden="true">&ldquo;</span>
+      Three hundred and nineteen guests <em>have left their mark</em> with four and a half stars.
+      <span class="reviews__close" aria-hidden="true">&rdquo;</span>
+    </h2>
+    <div class="reviews__row reveal">
+      <div class="reviews__stat">
+        <span class="reviews__stars" aria-hidden="true">★★★★★</span>
+        <strong data-count="4.5" aria-label="4.5">4.5</strong>
+        <span class="reviews__meta">average · 319 reviews</span>
+      </div>
+      <a class="reviews__cta" href="https://www.google.com/search?q=Nostaza+Restaurant+Al+Warqa+1+Dubai+reviews" target="_blank" rel="noopener">
+        Read all on Google
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <!--
+      GUEST REVIEW CARDS
+      ─────────────────────────────────────────────────────────────────
+      The three quotes below are illustrative placeholders written in the
+      voice of a typical Nostaza guest. Before going live, replace each
+      quote, name, and month with an actual approved review from Google
+      (with the reviewer's consent or first-name attribution only).
+    -->
+    <div class="reviews__cards">
+      <article class="review-card reveal" style="--i:0">
+        <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+        <p class="review-card__quote">Beef naadan tastes like home — the masala has that slow-cooked depth you only get when the kitchen actually grinds its own spice.</p>
+        <div class="review-card__attr">
+          <span class="review-card__name">Aisha</span>
+          <span class="review-card__sep" aria-hidden="true">·</span>
+          <span class="review-card__date">May 2026</span>
+          <span class="review-card__sep" aria-hidden="true">·</span>
+          <span class="review-card__src">via Google</span>
+        </div>
+      </article>
+
+      <article class="review-card reveal" style="--i:1">
+        <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+        <p class="review-card__quote">Open till 2 AM and the biryani is still clay-pot fresh. Our late-night fix after a long day in Al Warqa.</p>
+        <div class="review-card__attr">
+          <span class="review-card__name">Faisal</span>
+          <span class="review-card__sep" aria-hidden="true">·</span>
+          <span class="review-card__date">April 2026</span>
+          <span class="review-card__sep" aria-hidden="true">·</span>
+          <span class="review-card__src">via Google</span>
+        </div>
+      </article>
+
+      <article class="review-card reveal" style="--i:2">
+        <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+        <p class="review-card__quote">The karimeen pollichathu and the passion-fruit mojito together — that&rsquo;s the order. Staff treats first-timers like regulars.</p>
+        <div class="review-card__attr">
+          <span class="review-card__name">Priya</span>
+          <span class="review-card__sep" aria-hidden="true">·</span>
+          <span class="review-card__date">March 2026</span>
+          <span class="review-card__sep" aria-hidden="true">·</span>
+          <span class="review-card__src">via Google</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== VISIT ============== -->
+<section id="visit" class="visit" aria-labelledby="visit-heading">
+  <div class="visit__head">
+    <p class="kicker reveal">05 — Find Us</p>
+    <h2 id="visit-heading" class="heading reveal">Gargash Building, <em>Al&nbsp;Warqa&nbsp;01.</em></h2>
+  </div>
+
+  <div class="visit__grid">
+    <dl class="visit__info">
+      <div class="visit__row reveal">
+        <dt>Address</dt>
+        <dd>Gargash Building<br />Al Warqa 1, Dubai, UAE</dd>
+      </div>
+      <div class="visit__row reveal">
+        <dt>Hours</dt>
+        <dd>Daily &nbsp;·&nbsp; 6:00 AM – 2:00 AM<br /><span class="muted">Kitchen closes 1:45 AM</span></dd>
+      </div>
+      <div class="visit__row reveal">
+        <dt>Telephone</dt>
+        <dd><a class="link" href="tel:+971586879655">058 687 9655</a><br /><a class="link" href="tel:+97145519655">04 551 9655</a></dd>
+      </div>
+      <div class="visit__row reveal">
+        <dt>Social</dt>
+        <dd><a class="link" href="https://www.instagram.com/nostaza_restaurant/?hl=en" target="_blank" rel="noopener">@nostaza_restaurant</a></dd>
+      </div>
+    </dl>
+
+    <div class="visit__map reveal" aria-label="Map of Nostaza Restaurant, Al Warqa 1, Dubai">
+      <iframe title="Nostaza Restaurant location map" src="https://www.google.com/maps?q=Nostaza+Restaurant+Al+Warqa+1+Dubai&output=embed" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="visit__cta reveal">
+    <a href="tel:+971586879655" class="pill pill--solid">Call to Reserve</a>
+    <a href="https://wa.me/971586879655" target="_blank" rel="noopener" class="pill pill--ghost">WhatsApp</a>
+    <a href="https://www.talabat.com/uae/nostaza-restaurant" target="_blank" rel="noopener" class="pill pill--ghost">Order on Talabat</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Nostaza+Restaurant+Al+Warqa+1+Dubai" target="_blank" rel="noopener" class="pill pill--ghost">Directions</a>
+  </div>
+
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+  <div class="footer__inner">
+    <svg class="footer__logo" viewBox="0 0 40 40" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 5 L8 12 M10.5 5 L10.5 12 M13 5 L13 12"/>
+      <path d="M7 12 L14 12" stroke-width="1"/>
+      <path d="M10.5 12 L10.5 22"/>
+      <path d="M19.5 3 L22.5 3 L22.5 17 L19.5 17 Z" fill="currentColor" stroke="none"/>
+      <path d="M21 17 L21 27"/>
+      <ellipse cx="30" cy="8" rx="2.5" ry="4.5"/>
+      <path d="M30 12.5 L30 22"/>
+      <path d="M10.5 22 L24 33 M30 22 L16 33" opacity="0.85"/>
+    </svg>
+    <span class="wordmark wordmark--sm">Nostaza</span>
+    <p class="footer__line">Kerala Cuisine &nbsp;·&nbsp; Al Warqa, Dubai</p>
+    <p class="footer__small">© <span id="year"></span> Nostaza Restaurant. All rights reserved. &nbsp;·&nbsp; <a href="https://nostazarestaurant.wezaads.com/" target="_blank" rel="noopener">Official site</a></p>
+  </div>
+</footer>
+
+<!-- ============== LIGHTBOX ============== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Menu page viewer">
+  <button class="lightbox__close" type="button" aria-label="Close">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+  </button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 4 L7 12 L15 20"/></svg></button>
+  <figure class="lightbox__stage">
+    <img class="lightbox__img" src="" alt="" />
+    <figcaption class="lightbox__cap"></figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4 L17 12 L9 20"/></svg></button>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
